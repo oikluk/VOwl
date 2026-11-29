@@ -2,6 +2,7 @@
 #profile-title: 🌐 VOwl
 #announce: Не используй на сервисах из Белого Списка
 
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@151.236.114.141:6443?encryption=none&fp=firefox&pbk=pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8&security=reality&sid=f3e8b2b1&sni=max.ru&type=raw#🌐 №1 VOwl
-vless://97d77144-5d92-41dd-994c-c4a3004fe4f0@188.225.36.178:443?encryption=none&fp=firefox&mode=gun&pbk=_BkY8JU-ZLaCqwfdW1SRAlrektLv1WX4tNbQrO62PXc&security=reality&serviceName=grpc&sid=4ecb1d8f6aa31c90&sni=easystatic.org&type=grpc#🌐 №2 VOwl
-vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@151.236.114.141:6443?encryption=none&fp=qq&pbk=pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8&security=reality&sid=f3e8b2b1&sni=max.ru&spx=%2F&type=raw#🌐 №3 VOwl
+vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@151.236.114.141:6443?encryption=none&fp=qq&pbk=pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8&security=reality&sid=f3e8b2b1&sni=max.ru&spx=%2F&type=raw#🌐 №1 VOwl
+vless://b432a23a-acff-425c-bf69-70480cd6ed09@188.225.56.100:443?encryption=none&fp=firefox&host=e2.cdnwh.icu&path=%2Fstream%2Fsegment%2F3078a41dd7eb%2F&security=tls&sni=e2.cdnwh.icu&type=ws#🌐 №2 VOwl
+vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@151.236.114.141:6443?encryption=none&fp=qq&pbk=pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8&security=reality&sid=f3e8b2b1&sni=max.ru&type=raw#🌐 №3 VOwl
+vless://0d4807a7-260b-4d66-a71e-5e793c46c66e@151.236.114.141:6443?encryption=none&fp=firefox&pbk=pGFgy_rrpU51v3IFm-dYHOJskMDJO0kCAkIIHJdUSF8&security=reality&sid=f3e8b2b1&sni=max.ru&type=raw#🌐 №4 VOwl
