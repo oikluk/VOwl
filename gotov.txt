@@ -2,4 +2,8 @@
 #profile-title: 🌐 VOwl
 #announce: Не используй на сервисах из Белого Списка
 
-vless://d0b71648-2e48-45da-8f3a-e791956c7a4d@194.55.239.95:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=NFQPwqof8BUdvKsGwLi6buk20uw0TiIr-fTgT26D5g0&security=reality&sid=9c2378562188c3cb&sni=208.rupng.com&type=raw#🌐 №1 VOwl
+vless://edbe36cb-e322-4e10-ad34-36e6ea72c543@91.206.14.204:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=xJZgy1PaEukFZ06H3VV64iLhA8nlAj2MYwC68BKA5Sc&security=reality&sni=rmkv4khtlkf.calveron-edge73.cyou&type=raw#🌐 №1 VOwl
+vless://cc6a085f-1ed1-4dd9-97b8-1703f08227f6@46.254.17.195:30132?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1ix8MyCWyvG59RKmJKdMOu6TInE77w_w6HnJV94RpyI&security=reality&sid=dd5c36951f54b455&sni=gt.semnkkqtimfo.top&type=raw#🌐 №2 VOwl
+vless://0ba4fabb-6e74-3215-a5c3-707bd0337ebb@87.228.32.62:30085?encryption=none&fp=firefox&pbk=Rlg0mLRgDi2CyrgBpnOsnFA7TAMDMUEbjpr22REQfWI&security=reality&sid=56bf0ffd&sni=dl97.larchpointlabs.com&type=raw#🌐 №3 VOwl
+vless://9f2abb32-5245-4e3a-a027-e9cfd1f4a22e@87.228.32.17:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FBHsH_imxbv7yxdVhdJL8H4Ip0Qn10dbN0tu7hNMQVM&security=reality&sid=5d990d63&sni=app-page.betust.net&type=raw#🌐 №4 VOwl
+vless://3d1f763a-0169-4add-a7ee-28d981484ee7@188.225.36.195:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=0EvjGfFnwTnbZDU8edvEUGdTDv_IelIZEkrcCnh98xA&security=reality&sid=0f6bd31088bc5235&sni=booking.travel-train.cc&type=raw#🌐 №5 VOwl
