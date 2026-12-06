@@ -2,4 +2,3 @@
 #profile-title: 🌐 VOwl
 #announce: Не используй на сервисах из Белого Списка
 
-vless://eee454b3-f838-4422-9d89-085caeffe346@185.86.145.119:10473?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=iivfHbIzC0lsTIlaJFsQeCwjW9UmvK2j24gBLI_Qazc&security=reality&sid=7efc49a502088d31&sni=nl40.static-s3.org&spx=%2F&type=raw#🌐 №1 VOwl
