@@ -2,4 +2,9 @@
 #profile-title: 🌐 VOwl
 #announce: Не используй на сервисах из Белого Списка
 
-vless://97d77144-5d92-41dd-994c-c4a3004fe4f0@185.91.52.241:443?encryption=none&fp=firefox&mode=gun&pbk=1G7F-iW6LyXQcTzQhLhA_BavfAHoxpbTlCa2r96GgnM&security=reality&serviceName=grpc&sid=2366307c5e311f9f&sni=termonix.org&type=grpc#🌐 №1 VOwl
+vless://e5045860-3aad-45ef-9d66-1532ee0bfdc1@185.229.9.42:49072?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FIMwlRIFyIJsG9kBRLGdZCke2mVkhJHrss-0454HzAs&security=reality&sid=295b1ba4263d8884&sni=adm.lowriderclub.fans&type=raw#🌐 №1 VOwl
+vless://a4da7352-eaa1-4500-b8a5-17f2a5a27e79@78.159.245.208:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fapi%2Fv1%2Fstream%2Ftelemetry&security=tls&sni=msk-nl.avara.fit&type=ws#🌐 №2 VOwl
+vless://e32088ce-d8c9-4a23-b4b1-07e124ae036d@188.225.27.143:12496?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=hQRNi6dg40VTAow6gR0IPGEFf4WZQ9Qn-MxOmGM87QA&security=reality&sid=f83479919d4b500a&sni=wn-pl46.static-s3.org&type=raw#🌐 №3 VOwl
+vless://07de793b-93db-4758-a6a7-ab7796263f9d@87.228.33.86:443?encryption=none&flow=xtls-rprx-vision&fp=qq&pbk=oVDRgxMPguk3QN2d2Zd4KMd3fywxyrntYEdDwmh84hQ&security=reality&sid=52996439b5474f30&sni=app.fan-video.study&type=raw#🌐 №4 VOwl
+vless://a2e21bc6-e8c2-4308-abdf-9320ab73f9b2@45.8.228.220:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uhYxkOIL4KC6ic0ahTfSfxzoBGSL5KbBhFOlesWjB04&security=reality&sni=ruvds.q1t.fun&type=raw#🌐 №5 VOwl
+vless://5ec7f22b-28a2-4e7d-8eea-0c88c480730f@188.225.27.143:12496?encryption=none&flow=xtls-rprx-vision&fp=edge&pbk=hQRNi6dg40VTAow6gR0IPGEFf4WZQ9Qn-MxOmGM87QA&security=reality&sid=f83479919d4b500a&sni=wn-pl46.static-s3.org&type=raw#🌐 №6 VOwl
