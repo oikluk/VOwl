@@ -2,4 +2,5 @@
 #profile-title: 🌐 VOwl
 #announce: Не используй на сервисах из Белого Списка
 
-vless://8741fcec-44bc-4a92-836c-6b373c422907@78.159.245.208:443?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fapi%2Fv1%2Fstream%2Ftelemetry&security=tls&sni=msk-nl.avara.fit&type=ws#🌐 №1 VOwl
+vless://3068bf6e-968a-4061-b17f-0674bd4ca583@188.225.36.84:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mLm7rswHgLKriLhtlvRIm0Do1rrBieZ6u3IFEcmLiA0&security=reality&sid=2e0d013d5b340abb&sni=liderpirsger48.raha.su&type=raw#🌐 №1 VOwl
+vless://c3696d6e-a57c-4cee-9ce8-0f1bfa5d223e@185.229.9.42:49072?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=FIMwlRIFyIJsG9kBRLGdZCke2mVkhJHrss-0454HzAs&security=reality&sid=295b1ba4263d8884&sni=adm.lowriderclub.fans&type=raw#🌐 №2 VOwl
