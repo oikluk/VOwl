@@ -2,5 +2,3 @@
 #profile-title: 🌐 VOwl
 #announce: Не используй на сервисах из Белого Списка
 
-vless://e82ab72c-ba26-4da8-8824-0c956e83151b@46.254.17.182:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=pidTHXucHTes-xynkTwLAmXy-yZ6asEnlsWuS9V0WGU&security=reality&sid=e47b859b73501973&sni=strogo.icu&type=raw#🌐 №1 VOwl
-vless://e82ab72c-ba26-4da8-8824-0c956e83151b@37.9.4.238:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=6NzW38186YTABSjxD7AZClyabHuDWeI4cdW2SYPqnRQ&security=reality&sid=e6a84729d3e06a2e&sni=ottera.icu&type=raw#🌐 №2 VOwl
