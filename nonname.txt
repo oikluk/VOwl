@@ -1,0 +1,1 @@
+vless://0c1b8195-4d52-45b5-88a7-542b6ad07c0b@87.228.33.73:443?alpn=http%2F1.1&encryption=none&fp=android&host=sel-edge.burn.best&path=%2Fclient%2Fevents%2Feaa64d6c24f0%2F&security=tls&sni=sel-edge.burn.best&type=ws#%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%E2%80%94%20%2313
