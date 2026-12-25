@@ -1,0 +1,4 @@
+vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@185.86.145.183:52499?alpn=http%2F1.1&encryption=none&fp=safari&path=%2Fr67ws&security=tls&sni=reki67.rullerofthework.tattoo&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%E2%80%94%20%2320
+vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@185.86.145.183:52499?alpn=http%2F1.1&encryption=none&fp=qq&path=%2Fr67ws&security=tls&sni=reki67.rullerofthework.tattoo&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%E2%80%94%20%2319
+vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@185.86.145.183:52499?alpn=http%2F1.1&encryption=none&fp=edge&path=%2Fr67ws&security=tls&sni=reki67.rullerofthework.tattoo&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%E2%80%94%20%2317
+vless://07cd27c8-6f0c-4b8f-9576-ffe922663445@185.86.145.183:52499?alpn=http%2F1.1&encryption=none&fp=firefox&path=%2Fr67ws&security=tls&sni=reki67.rullerofthework.tattoo&type=ws#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%20%E2%80%94%20%2318
