@@ -1,1 +1,0 @@
-vless://180cd345-0b25-4fb4-9d51-a7b9f65a9b03@46.243.233.48:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=4Wb2F1Ac28Vk5rr_iwh9rH8PNgpQKBvObwK32OMPnEA&security=reality&sni=sq8.vingrod.com&type=raw#%F0%9F%87%AA%F0%9F%87%B8%20Spain%20%E2%80%94%20%237
